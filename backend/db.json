@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": "u1", "name": "Alice Rep", "email": "alice@acme.com", "password": "123456", "role": "rep" },
+    { "id": "u2", "name": "Bob Manager", "email": "bob@acme.com", "password": "123456", "role": "manager" }
+  ],
+  "leads": [],
+  "opportunities": []
+}
